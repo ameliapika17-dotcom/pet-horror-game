@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "python3 -m zipfile -e *.zip public",
+  "outputDirectory": "public"
+}
